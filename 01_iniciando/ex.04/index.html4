@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ex.04</title>
+</head>
+
+<body>
+    <h1>Explorando mais elementos html</h1>
+
+    <!-- Negrito -->
+    <p>Sou um <b>parágrafo legal</b> (●'◡'●)</p>
+    <!-- Negrito -->
+    <p>Sou um <strong>paárgrafo legal</strong> (●'◡'●)</p>
+    <!-- Itálico -->
+    <p>Sou um <i>parágrafo legal</i> (●'◡'●)</p>
+    <!-- Enfatizado -->
+    <p>Sou um <em>parágrafo legal</em> (●'◡'●)</p>
+    <!-- Marcado -->
+    <p>Sou um <mark>parágrafo</mark> (●'◡'●)</p>
+    <!-- Texto excluído -->
+    <p>Sou um <del>parágrafo</del> (●'◡'●)</p>
+    <!-- Inserido -->
+    <p>Sou um <ins>parágrafo</ins> (●'◡'●)</p>
+    <!-- Subescrito -->
+    <p>Sou um <sub>parágrafo</sub> (●'◡'●)</p>
+    <!-- Superescrito -->
+    <p>Sou um <sup>parágrafo</sup> (●'◡'●)</p>
+
+
+    <BR>
+    </BR>
+
+    <h2>CAROL COFFE ☕</h2>
+    <ul>
+
+        <li>Tapioca</li>
+        <LI>Ovo mexido</LI>
+        <LI> Chá Matte</LI>
+        <LI>Adoçante</LI>
+
+    </ul>
+    <BR>
+    <BR>
+    </BR>
+    <h3>PAGODEIRO COFFE ☕ ☕</h3>
+    <ul>
+<ul>
+    <LI>Yakult</LI>
+    <LI>Sucrilhos</LI>
+    <LI>Frios</LI>
+    <LI>Suco</LI>
+</ul>
+<br>
+<br>
+
+<h4>VITOR COFFE ☕</h4>
+<ol>
+    <li>pão com ovo</li>
+    <li>café</li>
+    <li>Pão de queijo</li>
+    <li>Pão rechedo</li>
+    <li>Nescau</li>
+    <li>Suco</li>
+</ol>
+
+</body>
+
+</html>
